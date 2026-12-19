@@ -239,6 +239,31 @@ Booking newborn sessions now in Orange County. Link in bio.
 
 #newbornphotography #orangecountynewbornphotographer #ocnewbornphotographer #irvinenewbornphotographer
 
+### Extra short captions (1–3 lines)
+
+**D.** Newborn photographer by title. Baby whisperer, swaddle expert and professional shusher by necessity. 🤫👶
+#newbornphotography #orangecountynewbornphotographer #ocnewbornphotographer #irvinenewbornphotographer #huntingtonbeachnewbornphotographer
+
+**E.** You bring the baby. I bring the swaddles, the white noise and all the patience. 🤍
+#newbornphotography #orangecountynewbornphotographer #ocnewbornphotographer #irvinenewbornphotographer #huntingtonbeachnewbornphotographer
+
+**F.** No posing experience needed. Not for you, and definitely not for your baby. 😄 That's what I'm here for.
+#newbornphotography #orangecountynewbornphotographer #ocnewbornphotographer #irvinenewbornphotographer #huntingtonbeachnewbornphotographer
+
+**G.** I'm a newborn photographer… and also your baby's first sleep consultant. 😴
+Newborn sessions at Tiny Snaps Studio, Orange County.
+#newbornphotography #orangecountynewbornphotographer #ocnewbornphotographer #irvinenewbornphotographer #huntingtonbeachnewbornphotographer
+
+**H.** Crying, feeding breaks, diaper surprises? All part of the plan. 🙌
+#newbornphotography #orangecountynewbornphotographer #ocnewbornphotographer #irvinenewbornphotographer #huntingtonbeachnewbornphotographer
+
+**I.** Photographer, swaddler, shusher, cheerleader. Whatever your session needs. 🤍
+#newbornphotography #orangecountynewbornphotographer #ocnewbornphotographer #irvinenewbornphotographer #huntingtonbeachnewbornphotographer
+
+**J.** Behind every sleepy newborn photo is a very busy photographer. 😅
+Save this if you're booking your newborn session! 📌
+#newbornphotography #orangecountynewbornphotographer #ocnewbornphotographer #irvinenewbornphotographer #huntingtonbeachnewbornphotographer
+
 ### Reel filming tips
 - Film a real BTS moment: you wrapping, shushing or warming a blanket (with parents' consent to post).
 - Use a "I'm a … but I'm also a…" template in Instagram Edits, or build the text cloud in CapCut with a serif font.
