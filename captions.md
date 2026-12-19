@@ -316,3 +316,70 @@ Booking newborn sessions now at Tiny Snaps Studio, Orange County.
 ### Tips
 - Use your best "baby in a prop" photo; a slow zoom in looks great under the text.
 - Tag or collab with the prop/wrap shop you used so the reel reaches their followers too.
+
+---
+
+# Reference post 4: "Emotional trust" (Newborn, Riyadh/Khobar)
+
+- **Posted:** Nov 16, 2025 · hashtags #newbornphotography #riyadh #khobar… (likely @paolaaldewliy, same hashtags as reel 1; account name not visible in the screenshot)
+- **Visual:** two calm, matching shots of the same baby in a heart-shaped bowl: wrapped in cream, then a close-up with a floral crown. Neutral boho tones.
+- **Topic:** what really makes a difference in a session is **emotional trust**, not gear or props.
+
+## Caption structure (summary)
+1. **Hook question:** "What really makes a difference during a session?" + one-word answer: emotional trust.
+2. **Cause & effect:** tense parents → baby feels it; calm, supported parents → everything flows.
+3. **What I do:** never rush, explain every step, take time, make everyone comfortable.
+4. **Payoff:** trust makes it easy, and that's when the most beautiful photos happen.
+5. **Values close:** photos *and* a pleasant memory of the day. "That's what I care about most."
+
+## Why it works
+| Element | Effect |
+|---|---|
+| Question hook with a surprising answer (not gear, but trust) | Makes people stop and read |
+| Talks to the parents' feelings, not the baby's poses | New parents feel seen and reassured |
+| Concrete promises (no rushing, explaining each step) | Builds trust before they even book |
+| Ends on personal values | Feels genuine, sets a premium, caring brand |
+| Soft, calm photos | The visual matches the message: calm baby = calm session |
+
+## Template
+```
+What really makes a difference in a [session type]? [Unexpected answer].
+[If X, then baby/client feels it. But when Y, everything flows.]
+That's why I [habit 1], [habit 2] and [habit 3].
+Because when [value], [result].
+And that's when [best outcome]. That's what I care about most. 🤍
+```
+
+## Your versions (Tiny Snaps Studio voice)
+
+**A. Full**
+What's the secret to a calm newborn session? It's not the props or the lighting. It's you feeling at ease. 🤍
+
+Babies pick up on everything. When mom and dad are relaxed, baby settles too.
+
+That's why at Tiny Snaps Studio I never rush. I walk you through each step, we take breaks whenever baby needs them, and you're always welcome to sit back with a warm drink.
+
+When you feel safe and supported, the whole session just flows.
+
+And that's when the sweetest photos happen: the ones you'll treasure, plus a day you'll actually remember fondly. That's what matters most to me.
+
+#newbornphotography #newbornsession #orangecountynewbornphotographer #ocnewbornphotographer #orangecountynewbornphotography #huntingtonbeachnewbornphotographer #irvinenewbornphotographer
+
+**B. Medium**
+The most important thing I bring to your newborn session isn't my camera. It's calm. 🤍
+Relaxed parents = a relaxed baby. So we go slow, I explain everything, and we take all the time your little one needs.
+Beautiful photos follow naturally.
+#newbornphotography #orangecountynewbornphotographer #ocnewbornphotographer #irvinenewbornphotographer #huntingtonbeachnewbornphotographer
+
+**C. Short**
+Calm parents, sleepy baby, beautiful photos. It all starts with trust. 🤍
+#newbornphotography #orangecountynewbornphotographer #ocnewbornphotographer #irvinenewbornphotographer
+
+**D. Short, question CTA**
+No rushing, no pressure, just a cozy session at baby's pace. 😴🤍
+What's your biggest worry before a newborn shoot? Tell me below 👇
+#newbornphotography #orangecountynewbornphotographer #ocnewbornphotographer #huntingtonbeachnewbornphotographer
+
+### Content tips
+- Pair with a carousel or slow reel: 2–3 calm images of the same baby in one setup (like the reference).
+- Add a parent quote in a later slide, e.g. "I didn't expect to feel so relaxed!" (use a real review only).
