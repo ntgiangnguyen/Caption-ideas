@@ -71,7 +71,7 @@ Add 1–3 topic hashtags per post (e.g. #newbornphotography #newbornsafety #newb
 
 ## 3. Original captions (written to the template)
 
-> Replace `[studio]` with your studio name. If you mention research or experts, check and cite a real source.
+> If you mention research or experts, check and cite a real source.
 
 ### 3.0 Your version of this reel (script + caption)
 
@@ -91,7 +91,7 @@ Add 1–3 topic hashtags per post (e.g. #newbornphotography #newbornsafety #newb
 
 Short answer: yes.
 💡 Each flash lasts a tiny fraction of a second, quicker than a blink, and newborns sleep through most of the session anyway.
-☁️ Every light at [studio] goes through a large umbrella or softbox, so it's soft and even, nothing like a phone flash.
+☁️ Every light at Tiny Snaps Studio goes through a large umbrella or softbox, so it's soft and even, nothing like a phone flash.
 ↗️ My lights are angled from the side and never aimed at your baby's face.
 🤲 Your baby is always within arm's reach, warm and supported, and safety comes before any pose.
 
@@ -107,7 +107,7 @@ Will those big studio lights hurt my baby's eyes? 👶💡
 Short answer: not at all.
 
 Each flash lasts a tiny fraction of a second, faster than your baby's own blink.
-At [studio], every light is softened through large umbrellas and softboxes, angled to the side and never aimed at baby's face. What reaches them is as gentle as early-morning window light.
+At Tiny Snaps Studio, every light is softened through large umbrellas and softboxes, angled to the side and never aimed at baby's face. What reaches them is as gentle as early-morning window light.
 
 📌 Save this if you're planning a newborn session, or send it to a friend who's expecting!
 Any other worries about your baby's photoshoot? Ask below and I'll answer 👇
