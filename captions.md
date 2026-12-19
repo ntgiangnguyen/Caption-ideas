@@ -42,9 +42,17 @@ The caption answers a question clients often ask: *"Are those big studio flashes
 [3–5 hashtags: niche + location + brand]
 ```
 
+## My hashtag set (Orange County)
+
+```
+#orangecountynewbornphotographer #ocnewbornphotographer #orangecountynewbornphotography #huntingtonbeachnewbornphotographer #irvinenewbornphotographer
+```
+
+Add 1–3 topic hashtags per post (e.g. #newbornphotography #newbornsafety #newbornposing).
+
 ## 3. Original captions (written to the template)
 
-> Replace `[city]` and `[studio]`. If you mention research or experts, check and cite a real source.
+> Replace `[studio]` with your studio name. If you mention research or experts, check and cite a real source.
 
 ### 3.1 Light safety (same topic, your own wording)
 Will those big studio lights hurt my baby's eyes? 👶💡
@@ -56,7 +64,7 @@ At [studio], every light is softened through large umbrellas and softboxes, angl
 📌 Save this if you're planning a newborn session, or send it to a friend who's expecting!
 Any other worries about your baby's photoshoot? Ask below and I'll answer 👇
 
-#newbornphotography #newbornphotographer #[city]photographer #newbornsession
+#newbornphotography #newbornsession #orangecountynewbornphotographer #ocnewbornphotographer #orangecountynewbornphotography #huntingtonbeachnewbornphotographer #irvinenewbornphotographer
 
 ### 3.2 Studio temperature
 Won't my baby get cold during the session? 🌡️
@@ -67,7 +75,7 @@ I use a heater, warm blankets under every setup, and always keep a wrap close by
 
 📌 Save this for your upcoming session and share it with a mom-to-be!
 
-#newbornphotography #newbornsafety #[city]newborn
+#newbornphotography #newbornsafety #orangecountynewbornphotographer #ocnewbornphotographer #orangecountynewbornphotography #huntingtonbeachnewbornphotographer #irvinenewbornphotographer
 
 ### 3.3 Safe posing
 Is the "baby chin-on-hands" pose you see online dangerous? 🤔
@@ -78,7 +86,7 @@ Your baby's safety always comes before any pretty picture.
 
 📌 Save this to help you choose the right photographer, and share it with anyone who should know!
 
-#newbornposing #newbornphotography #[city]photographer
+#newbornposing #newbornphotography #orangecountynewbornphotographer #ocnewbornphotographer #orangecountynewbornphotography #huntingtonbeachnewbornphotographer #irvinenewbornphotographer
 
 ### 3.4 Best time to book
 How old should my baby be for newborn photos? 🗓️
@@ -90,7 +98,7 @@ Tip: book while you're still pregnant, then just let me know when baby arrives.
 📌 Save this and send it to a friend who's expecting!
 How many days old was your little one at their shoot? 👇
 
-#newbornphotography #expectingmom #[city]newborn
+#newbornphotography #expectingmom #orangecountynewbornphotographer #ocnewbornphotographer #orangecountynewbornphotography #huntingtonbeachnewbornphotographer #irvinenewbornphotographer
 
 ### 3.5 Next reel idea (from the comments)
 **Behind the scenes: my newborn lighting setup.**
