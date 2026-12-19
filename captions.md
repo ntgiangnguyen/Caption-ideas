@@ -3,13 +3,32 @@
 ## 1. Reference reel: @paolaaldewliy (Newborn Photographer)
 
 - **Link:** https://www.instagram.com/reel/DYM3C37tRcf/
-- **Posted:** May 11, 2026 · ~409 likes · 6–8 comments
+- **Posted:** May 11, 2026 · ~409 likes · 16 comments · 9 reposts · **306 saves**
 - **Audio:** "Fly" (Dennis Korn, Dennis Kuo)
 - **Hashtags:** #newbornphotography #riyadh #khobar #saudiphotographer
-- **Note:** The video itself couldn't be viewed; only the caption was read (public page).
+- **Format:** ~7 short B-roll clips + one line of on-screen text per clip, music only (no voiceover).
+
+### Reel breakdown (scene by scene)
+| # | Footage | On-screen text |
+|---|---|---|
+| 1 | Photographer setting up a huge white parabolic umbrella with the flash head inside | "Every parent asks me this before a session" |
+| 2 | Wide BTS: sleeping baby in chin-on-hands pose, camera + big softbox in frame, space heater visible | "Studio flash can look frightening 😟" |
+| 3 | Baby sleeping on white backdrop, big diffuser and lens in frame | "If you're not familiar with photography, yes!" |
+| 4 | Photographer gently posing a wrapped baby, light behind the umbrella | "But did you know, that sunlight is" |
+| 5 | Close-up of hands posing a swaddled baby with pacifier | "actually dangerous for a baby's eyes?" |
+| 6 | Final-looking shot: baby in chin-on-hands pose, cream wrap | "So what about the flash? Full breakdown in the" |
+| 7 | Close-up of the same baby's sleeping face | "caption 👇" |
+
+**What the video does well**
+- **Hook = the client's fear**, said in the photographer's voice ("Every parent asks me this"), shown over the scariest-looking gear first.
+- **Validates the worry** ("can look frightening", "yes!") before correcting it, so parents don't feel judged.
+- **Surprise twist**: compares the flash with something parents think is harmless (sunlight). That curiosity gap keeps people watching.
+- **Open loop → caption**: the video never answers the question; it sends viewers to the caption. More time on the post, more saves.
+- **Visual flow**: scary gear → calm sleeping babies → hands-on care → beautiful final shot. The footage itself proves "the baby is fine".
+- **Text split across clips**, one short phrase per cut, so viewers have to keep watching to finish the sentence.
 
 ### Original caption summary
-The caption answers a question clients often ask: *"Are those big studio flashes safe for a newborn?"*
+Opens with "Yes, I get this question all the time, and it's a fair one…" and answers the question the video teases: *"Are those big studio flashes safe for a newborn?"*
 1. Answers straight away in the first line: "Yes, it is completely safe."
 2. Simple explanation: the flash is over faster than a blink.
 3. Builds trust with credible sources: pediatric research and a pediatric ophthalmologist's view.
@@ -53,6 +72,35 @@ Add 1–3 topic hashtags per post (e.g. #newbornphotography #newbornsafety #newb
 ## 3. Original captions (written to the template)
 
 > Replace `[studio]` with your studio name. If you mention research or experts, check and cite a real source.
+
+### 3.0 Your version of this reel (script + caption)
+
+**Shot list & on-screen text** (one phrase per clip, trending soft instrumental audio)
+| # | Footage to film | On-screen text |
+|---|---|---|
+| 1 | You adjusting your biggest light/umbrella | "The #1 question OC parents ask me 👇" |
+| 2 | Wide BTS: baby asleep, full light setup in frame | "Is that big flash safe for my baby?" |
+| 3 | Baby sleeping peacefully as the flash fires | "Totally fair question 🤍" |
+| 4 | Your hands gently posing / wrapping baby | "Here's what most people don't know…" |
+| 5 | Light shining through the diffuser, close-up | "The light is softened and never pointed at baby" |
+| 6 | Final edited image of a baby | "Full answer in the" |
+| 7 | Close-up sleeping face | "caption 👇" |
+
+**Caption**
+"Is that big flash safe for my newborn?" I hear this at almost every session, and I love that you ask. 🤍
+
+Short answer: yes.
+💡 Each flash lasts a tiny fraction of a second, quicker than a blink, and newborns sleep through most of the session anyway.
+☁️ Every light at [studio] goes through a large umbrella or softbox, so it's soft and even, nothing like a phone flash.
+↗️ My lights are angled from the side and never aimed at your baby's face.
+🤲 Your baby is always within arm's reach, warm and supported, and safety comes before any pose.
+
+📌 Save this for your session, or send it to a friend who's expecting!
+Any other questions before your newborn session? Drop them below 👇
+
+#newbornphotography #newbornsafety #orangecountynewbornphotographer #ocnewbornphotographer #orangecountynewbornphotography #huntingtonbeachnewbornphotographer #irvinenewbornphotographer
+
+> The original reel also compares the flash with sunlight. If you want to use that point, check a pediatric/eye-health source first and cite it.
 
 ### 3.1 Light safety (same topic, your own wording)
 Will those big studio lights hurt my baby's eyes? 👶💡
