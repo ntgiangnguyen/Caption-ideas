@@ -153,3 +153,93 @@ How many days old was your little one at their shoot? 👇
 Hook: "So many of you asked what lights I use, here's my full setup 👇"
 Content: overhead shot showing the light, umbrella and distance to baby, with gear labels on screen.
 CTA: "Save this if you're a new photographer!"
+
+---
+
+# Reference reel 2: @liliyaportraits (Maternity Photographer, Vancouver)
+
+- **Posted:** Nov 12 · 4 comments · **71 saves**
+- **Format:** Instagram reel template ("Template from myteamtrybe"): BTS clip of the photographer fixing a client's dress/hair, with a big text overlay.
+- **Hashtags:** #vancouvermaternityphotographer #pregnancyphotoshoot #maternityphotographer #vancouverpregnancyphotographer
+
+## On-screen text
+Big center line **"I'M A PHOTOGRAPHER but I'm also a…"** surrounded by a cloud of job titles:
+Memory keeper, Organizer, Cleaner, Interior designer, Chef, Therapist, Life coach, Sleep consultant, Hairdresser, Personal shopper, Event planner, Travel agent, Mind reader, Laundry technician, House manager, IT support, Stylist, Cheerleader, Nurse, Scheduling expert, Tutor, Weatherman, Negotiator.
+
+## Caption structure
+1. **Hook (repeats the video):** "I'm a photographer… but during your session, I'm also your…" + a list of small, specific roles (stylist, posing coach, dress fixer, hair checker…) ending with a warm, funny one ("personal confidence booster 😄").
+2. **Reveal the invisible work:** lots of little things happen behind the camera to make it feel easy.
+3. **Remove the fear:** "You don't need to know how to pose, what to do with your hands…"
+4. **Short punch line:** "That's what I'm there for."
+5. **Promise / outcome:** beautiful photos *and* an experience easier than expected 🤍.
+6. Hashtags: niche + city. No hard CTA.
+
+## Why it works
+| Element | Effect |
+|---|---|
+| Trending template + relatable "I'm also a…" format | Easy to make, fun to watch, and other photographers share it |
+| Text cloud on screen | People pause or rewatch to read everything, which boosts watch time |
+| Specific tiny tasks ("dress fixer", "hair checker") | Feels real and personal, shows care, not just "I take photos" |
+| Addresses the #1 client fear: "I don't know how to pose" | Turns the BTS joke into a booking reason |
+| Short one-line paragraphs | Easy to read on a phone |
+| Ends on feeling, not selling | Builds trust and fits a premium brand |
+
+## Template
+```
+I'm a [your job]… but during your session I'm also your [specific role], [role], [role] and sometimes your [warm/funny role] [emoji]
+
+[One line: what happens behind the camera to make it easy]
+
+You don't need to [client worry 1], [worry 2], or [worry 3].
+
+That's what I'm there for.
+
+[Outcome: what they leave with + how the experience feels] 🤍
+[hashtags]
+```
+
+## Your newborn version
+
+### On-screen text cloud (Tiny Snaps Studio)
+**"I'M A NEWBORN PHOTOGRAPHER but I'm also a…"**
+Baby whisperer, Swaddle expert, Professional shusher, Sleep consultant, Room heater operator, Burp assistant, Diaper changer, Milk-coma creator, Sibling entertainer, Mom's cheerleader, Dad's posing coach, Laundry technician, Sanitizing pro, Lullaby DJ, Outfit stylist, Hair fluffer, Pee-proof backdrop expert, Patience champion, Memory keeper.
+
+### Caption A (closest to the reference structure)
+I'm a newborn photographer… but during your session I'm also a baby whisperer, swaddle expert, professional shusher, burp assistant and, every now and then, a pee-proof backdrop changer. 😅
+
+So much happens behind the camera to keep your little one warm, sleepy and safe, and to keep you relaxed.
+
+You don't need to worry about a fussy baby, a feeding break, or a diaper surprise.
+
+That's what I'm there for.
+
+My goal is for you to go home with photos you'll treasure forever, and a session that felt calmer than you ever imagined. 🤍
+
+#newbornphotography #newbornsession #orangecountynewbornphotographer #ocnewbornphotographer #orangecountynewbornphotography #huntingtonbeachnewbornphotographer #irvinenewbornphotographer
+
+### Caption B (focus on new parents)
+New parents always apologize to me. "Sorry, she's crying." "Sorry, he just peed on the blanket." 🙈
+
+Please don't! At Tiny Snaps Studio, crying, feeding breaks and diaper blowouts are all part of the plan.
+
+You don't need a perfectly sleepy baby, a perfect outfit, or any posing experience.
+
+I've got the swaddles, the white noise, the warm room and all the patience in the world.
+
+You just sit back, sip something warm, and watch your baby's first portraits happen. 🤍
+
+📌 Save this for your session, or send it to a friend who's expecting!
+
+#newbornphotography #newmom #orangecountynewbornphotographer #ocnewbornphotographer #orangecountynewbornphotography #huntingtonbeachnewbornphotographer #irvinenewbornphotographer
+
+### Caption C (short, for a quick reel)
+I'm a newborn photographer… and a part-time shusher, swaddler and baby-sleep whisperer. 🤫👶
+You bring the baby. I'll handle everything else. 🤍
+Booking newborn sessions now in Orange County. Link in bio.
+
+#newbornphotography #orangecountynewbornphotographer #ocnewbornphotographer #irvinenewbornphotographer
+
+### Reel filming tips
+- Film a real BTS moment: you wrapping, shushing or warming a blanket (with parents' consent to post).
+- Use a "I'm a … but I'm also a…" template in Instagram Edits, or build the text cloud in CapCut with a serif font.
+- Keep it 5–8 seconds so viewers rewatch to read the whole word cloud.
