@@ -268,3 +268,51 @@ Save this if you're booking your newborn session! 📌
 - Film a real BTS moment: you wrapping, shushing or warming a blanket (with parents' consent to post).
 - Use a "I'm a … but I'm also a…" template in Instagram Edits, or build the text cloud in CapCut with a serif font.
 - Keep it 5–8 seconds so viewers rewatch to read the whole word cloud.
+
+---
+
+# Reference reel 3: @shannakayephotography × @mimiprops (Newborn)
+
+- **Engagement (at time of screenshot):** 15 likes · 1 repost
+- **Format:** Instagram reel template ("Template from tamara.sweasy"): a single newborn photo (baby in a knit bowl next to a teddy bear) with the quote in large serif text, revealed word by word.
+- **On-screen text:** "money can't buy happiness but it can buy newborn photos so… close enough"
+- **Caption (visible part):** "Enough said ❤️ handsome baby boy …"
+- **Collab post** with the prop brand (@mimiprops), so the reel shows up on both accounts.
+
+## Why it works
+| Element | Effect |
+|---|---|
+| Twist on a famous saying | Instantly relatable, makes people smile, easy to share |
+| Word-by-word reveal | Viewers stay until the punch line "close enough" |
+| One beautiful image | Easy to make, shows off your work |
+| Very short caption ("Enough said ❤️") | Lets the joke and photo do the work |
+| Collab with a prop brand | Doubles reach to the brand's followers |
+
+## Your version (Tiny Snaps Studio voice: warm, playful, Orange County)
+
+### On-screen text options
+- "money can't buy happiness… but it can buy newborn photos. so… close enough 🤍"
+- "money can't buy time… but newborn photos can freeze it. so… close enough"
+- "you can't keep them this tiny forever… but you can keep the photos"
+
+### Captions
+**A.** Enough said. 🤍 Those tiny fingers, that sleepy little face… worth every penny.
+#newbornphotography #orangecountynewbornphotographer #ocnewbornphotographer #irvinenewbornphotographer #huntingtonbeachnewbornphotographer
+
+**B.** Money can't buy happiness, but it can buy *this*. 😍 Close enough, right?
+Booking newborn sessions now at Tiny Snaps Studio, Orange County.
+#newbornphotography #orangecountynewbornphotographer #ocnewbornphotographer #orangecountynewbornphotography #irvinenewbornphotographer
+
+**C.** They're only this tiny for a few short weeks. The photos? Forever. 🤍
+📌 Save this if you're expecting!
+#newbornphotography #orangecountynewbornphotographer #ocnewbornphotographer #huntingtonbeachnewbornphotographer #irvinenewbornphotographer
+
+**D.** Best purchase you'll make this year? We're a little biased. 😄🤍
+#newbornphotography #orangecountynewbornphotographer #ocnewbornphotographer #irvinenewbornphotographer #huntingtonbeachnewbornphotographer
+
+**E.** Happiness, wrapped up and sound asleep. 😴🤍 Welcome to the world, little one.
+#newbornphotography #orangecountynewbornphotographer #ocnewbornphotographer #orangecountynewbornphotography #irvinenewbornphotographer
+
+### Tips
+- Use your best "baby in a prop" photo; a slow zoom in looks great under the text.
+- Tag or collab with the prop/wrap shop you used so the reel reaches their followers too.
