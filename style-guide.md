@@ -1,7 +1,7 @@
 # Caption style guide: Tiny Snaps Studio
 Inspired by the caption style of **@paolaaldewliy** (Newborn Photographer, Riyadh/Khobar)
 
-> Based on the posts saved so far: the "flash safety" reel (reel 1 in `captions.md`), the "emotional trust" post (post 4) and the "pricey" post (post 5). The profile page itself couldn't be loaded (Instagram blocked it), so send more captions or screenshots to refine this guide.
+> Based on the posts saved so far: the "flash safety" reel (reel 1 in `captions.md`), the "emotional trust" post (post 4), the "pricey" post (post 5) and the "RAW files" post (post 6). The profile page itself couldn't be loaded (Instagram blocked it), so send more captions or screenshots to refine this guide.
 
 ## 1. What defines her style
 
@@ -90,6 +90,10 @@ When she writes for other photographers (e.g. post 5, "A client mentioned it's p
 | No self-intro | "Hi, my name is…" + "subscribe for more secrets" |
 | Ends on values, soft CTA | "Your thoughts? 👇" + direct booking CTA |
 | ~80–150 words | Long, 250+ words |
+
+**Signature blocks she reuses:** the same intro ("Hi, my name is… subscribe to learn more secrets") and the same booking CTA ("Ready to turn your memories into stunning works of art?…") on every educator post. Consider writing your own fixed intro and sign-off so every post feels on-brand.
+
+**Metaphors:** she explains technical topics with one everyday metaphor carried through the whole caption (RAW files = a chef's ingredients). Try: bakery/cake, tailor/custom dress, garden/flowers.
 
 **Useful phrases from this mode (reworded for your own use):** "the elephant in the room", "not just photos, a family legacy", "value, not price", "investing, not spending", "not my client, and that's okay".
 

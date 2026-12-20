@@ -462,3 +462,76 @@ You're not paying for an hour of photos. You're paying for safety, patience, art
 How do you handle price questions? Tell me below 👇
 
 #newbornphotographer #photographybusiness #newbornphotography #orangecountynewbornphotographer
+
+---
+
+# Reference post 6: @paolaaldewliy, "Why RAW files can't belong to clients"
+
+- **Audience:** mixed: explains to parents, then asks other photographers a question; ends with a booking CTA
+- **Topic:** why she doesn't hand over RAW (unedited) files
+- **Mode:** educator voice (see `style-guide.md`, section 6)
+
+## Caption structure (summary)
+1. **Caps headline in quotes:** "WHY RAW FILES CAN'T BELONG TO CLIENTS"
+2. **Intro + subscribe CTA** (same as post 5, a recurring signature)
+3. **Reason 1:** RAW files are the photographer's intellectual property.
+4. **Extended metaphor, chef & ingredients:** RAW = ingredients / "secret sauce"; you hire her for the *cooking* (editing); giving RAW = ingredients without the recipe; a chef doesn't give away the secret recipe.
+5. **Benefit to the client:** keeping RAW ensures you get exceptional, finished images with her unique touch, "the ones that make you go 'Wow!'"
+6. **👉 Peer question:** "Photographers, do you provide RAW files to clients?"
+7. **🧡 Booking CTA** (same wording as post 5, a reused sign-off).
+
+## Why it works
+| Element | Effect |
+|---|---|
+| Quoted caps headline on a common client request | Hooks both parents (who ask) and photographers (who get asked) |
+| One extended metaphor (chef/ingredients) | Makes a technical topic easy and memorable for non-photographers |
+| Turns a "no" into a benefit for the client | The refusal feels like care, not control |
+| Repeated intro + CTA blocks | Consistent branding; saves time writing |
+| Question to peers | Sparks debate in comments |
+
+## Template (explain a policy with a metaphor)
+```
+"WHY I [POLICY]" 
+[Short intro + follow CTA]
+Here's why I [policy]:
+[Reason in one line]
+[Metaphor: X is like Y… you hire me for Z…]
+[If I did otherwise, it would be like…]
+[Benefit to you: what you get instead]
+👉 [Question for comments]
+🧡 [Booking CTA]
+```
+
+## Your versions (Tiny Snaps Studio)
+
+### A. Parent-facing (recommended)
+"Can I get the unedited files too?" 🤍 I get asked this often, and here's why I only deliver finished images.
+
+Think of a bakery. 🍰 The unedited (RAW) files are like flour, eggs and sugar. Everything is there, but it isn't the cake yet.
+
+When you book Tiny Snaps Studio, you're booking the baking: softening skin, warming tones, gentle light, and all the little details that make your baby's photos feel like *you*.
+
+Handing over the RAW files would be like giving you the ingredients and no recipe. I want you to have the finished cake: every image polished, consistent, and ready to print and treasure.
+
+That's my promise for every session. 🤍
+
+📌 Save this if you're preparing for your newborn session!
+
+#newbornphotography #newbornsession #orangecountynewbornphotographer #ocnewbornphotographer #orangecountynewbornphotography #huntingtonbeachnewbornphotographer #irvinenewbornphotographer
+
+### B. Parent-facing, short
+RAW files are the ingredients. Your gallery is the finished cake. 🍰 I only deliver the cake, made with love. 🤍
+#newbornphotography #orangecountynewbornphotographer #ocnewbornphotographer #irvinenewbornphotographer
+
+### C. Educator voice (for other photographers)
+"CAN I HAVE THE RAW FILES?" HOW I EXPLAIN IT 👇
+
+I use a bakery analogy, and parents get it right away:
+👉 RAW files = flour, eggs and sugar
+👉 My editing = the recipe and the baking
+👉 The gallery = the finished cake
+Nobody orders a cake and asks for a bag of flour. 😄
+
+Photographers, do you give RAW files to clients? Tell me below 👇
+
+#newbornphotographer #photographybusiness #newbornphotography #orangecountynewbornphotographer
