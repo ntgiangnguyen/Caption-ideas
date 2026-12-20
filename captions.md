@@ -383,3 +383,82 @@ What's your biggest worry before a newborn shoot? Tell me below 👇
 ### Content tips
 - Pair with a carousel or slow reel: 2–3 calm images of the same baby in one setup (like the reference).
 - Add a parent quote in a later slide, e.g. "I didn't expect to feel so relaxed!" (use a real review only).
+
+---
+
+# Reference post 5: @paolaaldewliy, "A client mentioned it's pricey. Here's how to answer"
+
+- **Engagement (at time of screenshot):** 13 comments · liked by a prop brand (@irina_bagatskaia_props)
+- **Audience:** other photographers (educational post), with a booking CTA for parents at the end
+- **Topic:** handling the price objection: value over price
+
+## Caption structure (summary)
+1. **ALL-CAPS headline hook + emoji:** "⭐ A CLIENT MENTIONED IT'S PRICEY. HERE'S HOW TO ANSWER 👇"
+2. **Intro + follow CTA:** who she is, "subscribe to learn more secrets about newborn photography ✅"
+3. **Name the problem:** "🐘 Let's talk about the elephant in the room: the cost question." Reframe: not selling photos, capturing a family legacy.
+4. **👉 Tip 1, ask a question:** "Is a low price the only thing that attracts you?" Then list what really drives the decision: quality, timelines, home service, name, experience, trust, portfolio → *value, not price*.
+5. **Accept the no:** some don't come back; "they're not my clients, and I'm not their photographer."
+6. **👉 Tip 2, handle the objection:** agree it's not cheap, but it's an exclusive service about your most valuable asset → *investing, not spending*.
+7. **👉 Tip 3, know your client:** some won't hear any argument; they can find a photographer who fits.
+8. **Engagement question:** "Your thoughts? 👇"
+9. **Booking CTA for parents:** "turn your memories into works of art…" + WhatsApp/DM to book.
+
+## Why it works
+| Element | Effect |
+|---|---|
+| Caps headline about a hot topic (pricing) | Stops other photographers mid-scroll; everyone faces this |
+| "Elephant in the room" + 🐘 | Playful, honest, signals a frank talk |
+| 👉 bullet points | Long text becomes scannable |
+| Reframes: legacy, value vs price, investing vs spending | Gives clear language to reuse |
+| Confident boundary ("not my client") | Positions her as premium and self-assured |
+| Two audiences: education + booking CTA | Grows authority with peers *and* reaches parents |
+| "Your thoughts? 👇" | Invites debate → comments (13) |
+
+**Note on style:** this is her *educator* voice: bolder, with more emojis and a direct sales CTA. It differs from her calm parent-facing captions (see `style-guide.md`, section 6).
+
+## Template (value vs price)
+```
+[EMOJI] [HOOK IN CAPS: a common objection] 👇
+🐘 Let's talk about [the uncomfortable topic].
+[Reframe: I'm not selling X, I'm giving Y.]
+👉 [What clients really pay for: list 3–5 values]
+👉 [Agree + reframe: not cheap, but an investment because…]
+👉 [Boundary: the right clients value this]
+[Question for comments] 👇
+[Booking CTA]
+```
+
+## Your versions (Tiny Snaps Studio)
+
+### A. Parent-facing (recommended for your audience)
+"Why do newborn sessions cost more than a regular photoshoot?" 🤍 It's a fair question, so let's talk about it.
+
+A newborn session isn't just an hour of pictures. It's 3–4 unhurried hours at your baby's pace, with breaks for every feed and cuddle.
+
+👉 Training in safe newborn posing and handling
+👉 A warm studio, freshly cleaned wraps, props and outfits for every baby
+👉 Careful editing of every final image
+👉 Heirloom-quality prints and albums made to last
+
+Your baby will only be this tiny for a few short weeks. These photos are something you'll hold onto for a lifetime, so it's less spending and more investing in a memory.
+
+📌 Save this if you're planning your newborn session. Questions? Send me a message, I'm happy to walk you through it.
+
+#newbornphotography #newbornsession #orangecountynewbornphotographer #ocnewbornphotographer #orangecountynewbornphotography #huntingtonbeachnewbornphotographer #irvinenewbornphotographer
+
+### B. Parent-facing, short
+You're not paying for an hour of photos. You're paying for safety, patience, art, and a memory of the tiniest version of your baby. 🤍
+#newbornphotography #orangecountynewbornphotographer #ocnewbornphotographer #irvinenewbornphotographer
+
+### C. Educator voice (if you post for other photographers)
+⭐ "YOUR PRICES ARE HIGH." HOW I ANSWER 👇
+
+🐘 Every newborn photographer hears it. Here's what I've learned:
+
+👉 Ask, don't defend. "What matters most to you in a newborn photographer?" Most parents say safety and experience, not price.
+👉 Agree, then reframe. "You're right, it's not the cheapest. It's 4 hours of safe, unhurried care and art you'll keep forever."
+👉 Let go gracefully. If price is the only factor, we're simply not the right fit, and that's okay.
+
+How do you handle price questions? Tell me below 👇
+
+#newbornphotographer #photographybusiness #newbornphotography #orangecountynewbornphotographer

@@ -1,7 +1,7 @@
 # Caption style guide: Tiny Snaps Studio
 Inspired by the caption style of **@paolaaldewliy** (Newborn Photographer, Riyadh/Khobar)
 
-> Based on the posts saved so far: the "flash safety" reel (reel 1 in `captions.md`) and the "emotional trust" post (post 4). The profile page itself couldn't be loaded (Instagram blocked it), so send more captions or screenshots to refine this guide.
+> Based on the posts saved so far: the "flash safety" reel (reel 1 in `captions.md`), the "emotional trust" post (post 4) and the "pricey" post (post 5). The profile page itself couldn't be loaded (Instagram blocked it), so send more captions or screenshots to refine this guide.
 
 ## 1. What defines her style
 
@@ -79,3 +79,18 @@ That's what makes the session feel easy, for baby and for you.
 📌 Save this for your session, or send it to a friend who's expecting.
 
 #newbornphotography #newbornsession #orangecountynewbornphotographer #ocnewbornphotographer #orangecountynewbornphotography #huntingtonbeachnewbornphotographer #irvinenewbornphotographer
+
+## 6. Her second mode: educator posts
+When she writes for other photographers (e.g. post 5, "A client mentioned it's pricey"), her style changes:
+
+| Parent-facing (calm) | Educator (bold) |
+|---|---|
+| Soft question hook | ALL-CAPS headline + ⭐ 👇 |
+| 0–2 soft emojis | 👉 bullets, 🐘 ✅ emojis as signposts |
+| No self-intro | "Hi, my name is…" + "subscribe for more secrets" |
+| Ends on values, soft CTA | "Your thoughts? 👇" + direct booking CTA |
+| ~80–150 words | Long, 250+ words |
+
+**Useful phrases from this mode (reworded for your own use):** "the elephant in the room", "not just photos, a family legacy", "value, not price", "investing, not spending", "not my client, and that's okay".
+
+**For Tiny Snaps Studio:** use the calm parent-facing mode for most posts. Borrow the 👉 bullets and the "investing, not spending" reframe when talking about pricing to parents. Use the bold educator mode only if you start posting tips for other photographers.
