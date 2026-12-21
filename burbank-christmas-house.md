@@ -1,15 +1,17 @@
-# Burbank "Neverland" Christmas house: reel hooks & captions
+# Best Christmas house in Burbank: reel hooks & captions
+
+> Theme: the yard is decorated as **Neverland**, the island from *Peter Pan* (pirate ship, mermaids, Wendy, Captain Hook, Lost Boys, Tinker Bell, Mickey dressed as Peter Pan).
 
 - **Address:** 1505 N Valley St, Burbank, CA 91505
 - **Highlights (from the footage):** pirate ship with lit rigging on the roof, Mermaid Cove ("Happy Holidays"), Wendy, Captain Hook, Smee, Lost Boys, teepee, Tinker Bell, treehouse with fall leaves; **photos with Santa** ("Step Into Magic" booth) and **Mickey Mouse dressed as Peter Pan**
 - **Photos:** $10 donation required
-- **Video:** `burbank-neverland-reel.mp4` (9:16, ~26 s, no audio; add a trending holiday sound in Instagram)
+- **Video:** `burbank-christmas-house-reel.mp4` (9:16, ~26 s, no audio; add a trending holiday sound in Instagram)
 - ⚠️ Clip `IMG_1795.MOV` is a different house ("Santa's Village", @santasvillagelamirada, La Mirada), so it was left out of this reel.
 
 ## Reel edit (what's in the video)
 | Time | Clip | On-screen text |
 |---|---|---|
-| 0–3 s | Crowd + pirate ship wide | **This house in Burbank turned into NEVERLAND** |
+| 0–3 s | Crowd + pirate ship wide | **The BEST Christmas house in Burbank** |
 | 3–5.8 s | Pirate ship & entrance | A pirate ship on the roof?! |
 | 5.8–8.8 s | Mermaid Cove | There's even a Mermaid Cove |
 | 8.8–11.8 s | Wendy & teepee | Wendy, Captain Hook & the Lost Boys |
@@ -19,6 +21,15 @@
 | 21.8–26.3 s | Crowd, lit tree | 1505 N Valley St, Burbank CA 91505 · $10 donation for photos · Save this for your holiday night out! |
 
 ## Hook options (first 1–3 seconds)
+**Used in the video:** The BEST Christmas house in Burbank
+
+More "best" variations:
+- The best Christmas house in Burbank (and it's not even close) 🎄
+- Best Christmas lights in Burbank? I found them.
+- If you only see one Christmas house in LA this year, make it this one
+- The best Christmas house in Burbank has Santa AND Mickey 🎅🐭
+
+Other angles:
 1. This house in Burbank turned into NEVERLAND 🏴‍☠️
 2. POV: you found the most magical Christmas house in LA
 3. There's a pirate ship on this house's roof… in Burbank?!
@@ -33,7 +44,7 @@
 ## Captions (English)
 
 ### A. Full
-This Burbank house turned into Neverland for Christmas 🏴‍☠️✨
+The best Christmas house in Burbank? This one. 🎄✨ The whole yard is a Peter Pan wonderland.
 
 A glowing pirate ship on the roof, Mermaid Cove, Wendy, Captain Hook and the Lost Boys around every corner. It honestly feels like stepping into the movie.
 
@@ -50,7 +61,7 @@ Go after dark for the best lights, and bring cash for the donation. 🎄
 #burbank #burbankchristmaslights #christmaslights #lachristmaslights #losangeleschristmas #christmashouse #thingstodoinla #santaphotos #familyfunla #holidaysinla
 
 ### B. Short
-Neverland… in Burbank?! 🏴‍☠️ Santa + Mickey photos for a $10 donation.
+The best Christmas house in Burbank 🎄 Santa + Mickey photos for a $10 donation.
 📍 1505 N Valley St, Burbank, CA 91505
 #burbankchristmaslights #christmaslights #thingstodoinla #santaphotos
 
@@ -63,7 +74,7 @@ Photos are a $10 donation. Little ones will talk about it for weeks.
 #familyfunla #burbankchristmaslights #christmaslights #lachristmaslights #kidsactivitiesla
 
 ### D. Tiny Snaps Studio angle (if posting on the studio account)
-Little ones + Christmas lights = pure magic. ✨ This Burbank house turned into Neverland this year, complete with a pirate ship, Mermaid Cove, Santa and Mickey. 🎄
+Little ones + Christmas lights = pure magic. ✨ This might be the best Christmas house in Burbank this year, complete with a pirate ship, Mermaid Cove, Santa and Mickey. 🎄
 A perfect first holiday outing for your newest family member. 🤍
 📍 1505 N Valley St, Burbank, CA 91505 · $10 donation for Santa/Mickey photos
 #christmaslights #burbankchristmaslights #firstchristmas #orangecountynewbornphotographer #ocnewbornphotographer
